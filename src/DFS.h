@@ -20,7 +20,7 @@ typedef struct {
 } TipoPilha;
 
 
-// Funções de manipulação da pilha dinâmica
+// FunÃ§Ãµes de manipulaÃ§Ã£o da pilha dinÃ¢mica
 
 void FPVazia(TipoPilha *Pilha) { 
 	Pilha ->Topo=(TipoApontador) malloc(sizeof(TipoCelula)); 

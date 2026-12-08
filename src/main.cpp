@@ -278,7 +278,7 @@ int main(){
 	while(op!=0){
 		system("cls");
 		printf(" A quantidade de vertices e: %d \n",n);
-		printf("\n 0-Sair\n 1-Digitar a Densidade\n 2-Criar Grafo Orientado\n 3-Criar Grafo nao Orientado\n 4-Executar teste de tempo de caminhos minimos\n 5-Executar teste de tempo para visitação\n 6-Mostar Grafo\n 7-Gerar Arquivo\n");
+		printf("\n 0-Sair\n 1-Digitar a Densidade\n 2-Criar Grafo Orientado\n 3-Criar Grafo nao Orientado\n 4-Executar teste de tempo de caminhos minimos\n 5-Executar teste de tempo para visitaÃ§Ã£o\n 6-Mostar Grafo\n 7-Gerar Arquivo\n");
 		scanf("%d",&op);
 		aresta = ((n*n-n)/2)*densidade;
 		switch(op){

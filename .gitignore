@@ -1,0 +1,12 @@
+# Build output
+*.o
+*.obj
+*.exe
+*.out
+*.gch
+*.pch
+build/
+
+# IDE
+.vscode/
+.idea/
